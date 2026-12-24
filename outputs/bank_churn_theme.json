@@ -1,0 +1,70 @@
+{
+  "name": "Bank Churn Clean",
+  "dataColors": ["#1F3864", "#C0392B", "#2E86C1", "#16A085", "#F39C12", "#7F8C8D", "#8E44AD", "#34495E"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#1F3864",
+  "good": "#16A085",
+  "neutral": "#F39C12",
+  "bad": "#C0392B",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1F3864" },
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#1F2937" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2937" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4B5563" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E3E8EF" } }, "radius": 12 }],
+        "dropShadow": [{ "show": true, "preset": "BottomRight", "color": { "solid": { "color": "#1F3864" } }, "transparency": 88, "shadowBlur": 10, "shadowDistance": 3 }],
+        "title": [{ "show": true, "fontSize": 13, "fontColor": { "solid": { "color": "#1F2937" } }, "bold": true, "fontFamily": "Segoe UI Semibold" }],
+        "subTitle": [{ "show": false }],
+        "padding": [{ "top": 10, "bottom": 10, "left": 14, "right": 14 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#EEF2F7" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#E2E8F0" } }, "transparency": 0 }]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "labels": [{ "show": true, "fontSize": 10, "color": { "solid": { "color": "#1F2937" } } }],
+        "valueAxis": [{ "show": false, "gridlineShow": false, "showAxisTitle": false }],
+        "categoryAxis": [{ "show": true, "showAxisTitle": false, "fontSize": 10 }]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "labels": [{ "show": true, "fontSize": 10, "color": { "solid": { "color": "#1F2937" } } }],
+        "valueAxis": [{ "show": false, "gridlineShow": false, "showAxisTitle": false }],
+        "categoryAxis": [{ "show": true, "showAxisTitle": false, "fontSize": 10 }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "labels": [{ "show": true, "fontSize": 10, "color": { "solid": { "color": "#1F2937" } } }],
+        "valueAxis": [{ "show": false, "gridlineShow": false, "showAxisTitle": false }],
+        "categoryAxis": [{ "show": true, "showAxisTitle": false, "fontSize": 10 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#1F3864" } }, "bold": true, "fontSize": 10 }],
+        "values": [{ "fontSize": 10, "fontColorPrimary": { "solid": { "color": "#1F2937" } }, "backColorPrimary": { "solid": { "color": "#FFFFFF" } }, "backColorSecondary": { "solid": { "color": "#F3F6FA" } } }],
+        "grid": [{ "gridHorizontal": false, "gridVertical": false, "rowPadding": 4 }],
+        "total": [{ "totals": false }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "show": false }],
+        "items": [{ "fontColor": { "solid": { "color": "#1F3864" } }, "textSize": 11, "background": { "solid": { "color": "#FFFFFF" } }, "outline": "Frame", "outlineColor": { "solid": { "color": "#1F3864" } } }],
+        "title": [{ "show": false }]
+      }
+    }
+  }
+}
