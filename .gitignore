@@ -24,6 +24,9 @@ credentials*
 # Raw dataset – not redistributed; download it from Kaggle (see README "Get the data")
 data/*.csv
 
+# Video build intermediates (voice clips, cropped panels); the final MP4 stays
+outputs/video_build/
+
 # Editor / OS clutter
 .vscode/
 .idea/

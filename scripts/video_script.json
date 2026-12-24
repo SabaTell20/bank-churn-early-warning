@@ -1,0 +1,18 @@
+[
+  {"scene": 1, "narration": "Which bank customers are about to leave, and why?",
+   "tts": "Which bank customers are about to leave, and why?"},
+  {"scene": 2, "narration": "I analysed ten thousand bank customers. About twenty percent of them churned.",
+   "tts": "I analysed ten thousand bank customers. About twenty percent of them, churned."},
+  {"scene": 3, "narration": "Customers aged fifty-one to sixty churned the most. Customers with two products churned the least. And Germany churned at double the rate.",
+   "tts": "Customers aged fifty-one to sixty, churned the most. Customers with two products, churned the least. And Germany, churned at double the rate."},
+  {"scene": 4, "narration": "I compared four models. XGBoost won, with a ROC-AUC of zero point eight seven on unseen data. Tuning the decision threshold raised recall from forty-eight to sixty-six percent.",
+   "tts": "I compared four models. XGBoost won, with an R-O-C A-U-C of zero point eight seven, on unseen data. Tuning the decision threshold, raised recall from forty-eight, to sixty-six percent."},
+  {"scene": 5, "narration": "With SHAP, every flagged customer comes with a reason, and a suggested action.",
+   "tts": "With SHAP, every flagged customer comes with a reason, and a suggested action."},
+  {"scene": 6, "narration": "Targeting the riskiest twenty percent of customers reaches sixty-three percent of churners. That's three times better than random.",
+   "tts": "Targeting the riskiest twenty percent of customers, reaches sixty-three percent of churners. That's three times better, than random."},
+  {"scene": 7, "narration": "All of it feeds a Power BI dashboard for the retention team.",
+   "tts": "All of it feeds a Power BI dashboard, for the retention team."},
+  {"scene": 8, "narration": "Built with Python, XGBoost, SHAP and Power BI.",
+   "tts": "Built with Python, XGBoost, SHAP, and Power BI."}
+]
