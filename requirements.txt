@@ -1,0 +1,15 @@
+# Tested with Python 3.12 on Windows 11
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.10.0
+xgboost==3.5.0
+shap==0.54.1
+joblib==1.6.0
+jupyter==1.1.1
+notebook==7.7.0
+ipykernel==7.4.0
+nbconvert==7.18.0
+nbformat==5.11.1
+pypdfium2==5.16.0   # only for scripts/pdf_to_png.py

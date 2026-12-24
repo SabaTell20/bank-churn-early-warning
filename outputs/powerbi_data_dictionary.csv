@@ -1,0 +1,12 @@
+﻿Column,Description
+CustomerId,Customer identifier (join key)
+"Geography, Gender, Age, AgeBand, CreditScore, Tenure, Balance, NumOfProducts, HasCrCard, IsActiveMember, EstimatedSalary","Customer attributes from the source data (Balance and salary in €, assumed)"
+ChurnProbability,"Model's estimated probability of churning (0–1), out-of-fold"
+RiskSegment,High (≥0.50) / Medium (0.29–0.50) / Low (<0.29)
+RiskRank,1 = riskiest customer
+ExpectedBalanceAtRisk,ChurnProbability × Balance (€) – for value-based prioritisation
+"TopReason, Reason2, Reason3","Top features pushing this customer towards churn (SHAP), in plain language"
+SuggestedAction,Next-best action from the top actionable reason (Age and Gender are never used to pick an action)
+ActualExited,Historical outcome (1 = left). Use for validation only – not available for future customers
+ScoringFold,Which of the 5 out-of-fold models scored this customer
+ModelVersion,Model and threshold used

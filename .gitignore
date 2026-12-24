@@ -1,0 +1,32 @@
+# Python virtual environment (large, machine-specific; rebuilt from requirements.txt)
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Jupyter autosave copies
+.ipynb_checkpoints/
+
+# Secrets and credentials – never commit these
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets*
+credentials*
+*token*
+
+# Raw dataset – not redistributed; download it from Kaggle (see README "Get the data")
+data/*.csv
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
